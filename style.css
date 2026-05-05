@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* Search */
+#search {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #888686;
+    margin-bottom: 20px;
+}
+
+/* List */
+.item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left {
+    font-weight: bold;
+}
+
+.right {
+    text-align: right;
+    font-size: 13px;
+    color: gray;
+}
+
+/* Artikel colors */
+.der { color: red; }
+.die { color: green; }
+.das { color: blue; }
